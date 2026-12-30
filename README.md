@@ -16,9 +16,8 @@ Hi there 👋 I'm Elahe Beigi
 
 > Front-end Developer
 
-Front-end Developer with 3+ years of experience building responsive, user-friendly web applications with React and Next.js. I work at Behineh Pardaz Vira on health-fintech products, including the MediPay platform. I care about clean interfaces, smooth user experience and clean code. I'm based in Karaj, Iran.
+Front-end Developer with 3+ years of experience building responsive web applications with React and Next.js. I care about clean interfaces, good user experience and clean code. I'm based in Karaj, Iran.
 
-- 🔭 Currently working on **MediPay** — a medical credit and installment payment platform
 - 🌱 Always learning new web technologies
 - 💬 Ask me about **React, Next.js, Tailwind CSS, PWA**
 - ⚡ I use AI tools the right way: to improve initial code, debug faster and speed up my work
@@ -42,11 +41,9 @@ Front-end Developer with 3+ years of experience building responsive, user-friend
 ![ZAP](https://img.shields.io/badge/ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
 ![AI Tools](https://img.shields.io/badge/AI_Tools-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-## &lt; Featured Project / &gt;
+## &lt; What I Do / &gt;
 
-### [MediPay — Medical credit & installment payment](https://medipay24.com/fa/)
-
-A health-fintech platform that splits treatment costs into four equal installments. Users get credit in the app, choose a medical center and pay online. MediPay works with banks and insurers and has more than 500 partner medical centers.
+I build clean and fast web applications with React and Next.js.
 
 ## 🤝 Connect with Me
 
